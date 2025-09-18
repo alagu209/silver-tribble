@@ -1,0 +1,360 @@
+﻿Edu Tutor AI: Personalized 
+Learning  
+Generative AI with IBM 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+Project Description:  
+EduTutor AI uses the Granite model from Hugging Face to create simple, personalized 
+learning tools like concept explainers, quizzes generator and add more functionalities 
+that you like. This project is deployed in Google Colab using Granite for low setup effort 
+and reliable performance. 
+
+Pre-requisites:  
+1.​ Gradio Framework Knowledge: Gradio Documentation  
+2.​ IBM Granite Models (Hugging Face): IBM Granite models 
+3.​ Python Programming Proficiency: Python Documentation 
+4.​ Version Control with Git: Git Documentation 
+5.​ Google Collab’s T4 GPU Knowledge:  Google collab  
+
+Project Workflow: 
+Activity-1: Exploring Naan Mudhalavan Smart Interz Portal. 
+
+Activity-2: Choosing a IBM Granite Model From Hugging Face. 
+
+Activity-3: Running Application In Google Colab. 
+
+Activity-4: Upload your Project in Github. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+1   
+
+
+
+Activity-1: Exploring Naan Mudhalavan Smart Interz Portal. 
+●​ Search for “Naan Mudhalavan Smart Interz” Portal in any Browser.  
+
+ 
+
+●​ Then Click on the first link. (Naanmudhalvan Smartinternz) Then login 
+with your details. 
+
+ 
+
+ 
+
+2   
+
+
+
+●​ Then you will be redirected to your account then click on “Projects” 
+Section. There you can see which project you have enrolled in here it is 
+“EduTutor AI”. 
+
+ 
+
+ 
+
+●​ Then click on “Access Resources” and go to the “Guided Project” Section.  
+
+ 
+
+3   
+
+
+
+ 
+
+ 
+
+ 
+
+●​ Click on the “Go to workspace” section. Then you can find the detailed 
+explanation of Generative AI Project using IBM Watsonx API key. 
+
+ 
+
+ 
+
+●​ Click on “Project Workspace”, there you can find your project progress and 
+Place to upload “Demo link”. 
+
+4   
+
+
+
+ 
+
+●​ Now we have gone through portal understanding, now lets find a IBM 
+granite model from hugging face to integrate in our project. 
+
+ 
+
+Activity-2: Choose a IBM Granite model From Hugging Face. 
+●​  Search for “Hugging face” in any browser. 
+
+ 
+
+5   
+
+
+
+●​ Then click on the first link (Hugging Face), then click on signup and create 
+your own account in Hugging Face. Then search for “IBM-Granite models” 
+and choose any model.  
+
+ 
+
+ 
+
+●​ Here for this project we are using “granite-3.2-2b-instruct” which is 
+compatible fast and light weight.  
+
+ 
+
+●​ Now we will start building our project in Google collab. 
+
+6   
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Activity-3: Running Application in Google Collab. 
+●​  Search for “Google collab” in any browser. 
+
+ 
+
+●​ Click on the first link (Google Colab), then click on “Files” and then “Open 
+Notebook”. 
+
+7   
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+●​ Click on “New Notebook” 
+
+ 
+
+●​ Change the title of the notebook “Untitled” to “Health AI”. Then click on 
+“Runtime”, then go to “Change Runtime Type”. 
+
+8   
+
+
+
+ 
+
+ 
+
+ 
+
+●​ Choose “T4 GPU” and click on “Save”
+
+9   
+
+
+
+ 
+●​ Then run this command in the first cell “!pip install transformers torch 
+
+gradio -q”. To install the required libraries to run our application.  
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+●​ Then run the rest of the code in the next cell. 
+
+10   
+
+
+
+ 
+
+ 
+
+ 
+
+●​ You can find the code here in this link: Edu Tutor AI Code 
+
+ 
+
+ 
+
+ 
+
+ 
+
+11   
+
+
+
+OUTPUT: 
+
+●​ Now you can see our model is being Downloaded and the application is 
+running. 
+
+ 
+
+●​ Click on the URl to open the Gradio Application click on the link.  
+
+ 
+
+●​ You can View the Application is running in the other tab. 
+
+ 
+
+12   
+
+
+
+ 
+
+ 
+
+Activity-4: Upload Your Project in GitHub.  
+●​ Search for “GitHub” in any browser, then click on the first link (GitHub). 
+
+ 
+
+13   
+
+
+
+●​ Then click on “Signup” and create your own account in GitHub. If you 
+already have an account click on “Sign in” 
+
+ 
+
+●​ Click on “Create repository”. 
+
+ 
+
+●​ In “General” Name your repo. (Here I have given “IBM-Project” as my repo 
+name and it is available) 
+
+14   
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+●​ In “Configurations” Turn On “Add readme” file Option. 
+
+ 
+
+●​ Now Download your code from Google collab by Clicking on “File”, then 
+Goto “Download” then download as “.py”. 
+
+15   
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+●​ Then your repository is created, then Click on “Add file” Option. Then Click 
+“Upload files” to upload your files. 
+
+16   
+
+
+
+ 
+
+●​ Click on “choose your files”. 
+
+ 
+
+ 
+
+●​ Choose your project file and click on “Open”. 
+
+17   
+
+
+
+ 
+
+●​ After your file has Uploaded Click on “Commit changes”. 
+
+ 
+
+18
